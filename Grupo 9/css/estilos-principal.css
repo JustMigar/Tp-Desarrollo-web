@@ -1,0 +1,97 @@
+﻿@import url("temas-colores-fuentes.css");
+:root { 
+    --fuente-titulo: 'Merriweather', sans-serif;
+     --fuente-texto: 'Roboto', sans-serif;
+     --fuente-links: 'Montserrat', sans-serif;
+}
+
+body{
+   font-family: var(--fuente-texto);
+   color: var(--light-color-acento-1);
+}
+a{
+   font-family: var(--fuente-links);
+}
+h1, h2, h3 {
+   font-family: var(--fuente-titulo);
+}
+#encabezado-principal {
+   background-color: var(--light-color-acento-2);
+   color: white;
+}
+
+/*miguel*/
+#navegacion-categoria {
+   display: flex;
+   justify-content: center;
+   margin: 2rem 3rem 3rem 3rem;
+}
+.tab-categoria{
+   flex: 1;
+   text-align: center;
+   text-decoration: none;
+   background-color: var(--light-color-fondo);
+   font-family: var(--fuente-links);
+   padding: 1rem 3rem 1rem 3rem;
+   border: 1px solid black;
+   border-radius: 0.5rem 0.5rem 0rem 0rem;
+   color: black;
+}
+.tab-categoria:visited{
+   text-decoration: none;
+   color: black;
+}
+.tab-categoria:focus{
+   color: black;
+   background-color: var(--light-color-acento-2);
+}
+/*miguel*/
+
+#seccion-categoria {
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   gap: 30px;
+   max-width: 1200px;
+   margin: 0 auto;
+   min-height: 720px;
+   background-color: var(--light-color-fondo);
+}
+.articulo-categoria {
+   
+   background-color: var(--light-color-acento-3);
+   border-radius: 8px;
+   padding: 15px;
+   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+   border: solid 3px gray;
+   border-radius: 8px;
+   font-size: 0.9em;
+}
+.articulo-categoria p {
+   margin: 5px 0;
+}
+.item-valor-portada{
+   max-width: 100%;
+   margin: 0 auto 15px;
+}
+.item-valor-nombre{
+   text-align: center;
+   background-color: var(--light-color-acento-2);
+   padding: 5px 10px;
+    font-family: var(--fuente-titulo);
+    font-size: 18px;
+}
+.item-valor-autor{
+   font-family: var(--fuente-titulo);
+   font-size: 15px;
+   text-align: center;
+   
+}
+#footer-principal {
+   background-color: var(--light-color-acento-1);
+   color: white;
+}
+
+#qr-code {
+   width:100px;
+   height:100px;
+}

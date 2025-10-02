@@ -1,0 +1,81 @@
+﻿/* estilos-registrarse.css */
+@import url('./temas-colores-fuentes.css');
+
+
+:root {
+    /* fuentes*/
+  --fuente-titulo: 'Merriweather', serif;
+  --fuente-texto: 'Roboto', sans-serif;
+  --fuente-links: 'Montserrat', sans-serif;
+  /*tipo de fuente*/
+}
+
+h1 {
+  font-family: var(--fuente-titulo);
+}
+input, button, p {
+  font-family: var(--fuente-texto);
+
+}
+a {
+  font-family: var(--fuente-links);
+  text-decoration: none;
+
+}
+a:visited{
+  color: #0000cc;
+}
+
+/*tipo de fuente*/
+
+/*disenio de pag*/
+body{
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.caja-recuperar{
+    width: 100%;
+    max-width: 400px;
+    border: 2px solid black ;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    background-color: var(--light-color-fondo);
+    text-align: center;
+    
+
+}
+.formulario-registrarse{
+  
+    margin: 1em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.Entrada-datos{
+    padding: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 0 auto;
+    width: 50%;
+    text-align: initial;
+    
+}
+.button_form{
+    padding: 1em;
+    padding-left: 4.5em;
+    padding-right: 4.5em;
+    background-color: var(--light-color-acento-2);
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+    color: white;
+}

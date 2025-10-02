@@ -1,0 +1,28 @@
+﻿/* URL Paleta de colores LIGHT: https://coolors.co/f8fcda-e3e9c2-000000-586ba4-a5abaf */
+/* URL Paleta de colores DARK: https://coolors.co/0d0d0d-1c1c1e-2e3440-3b4252-81a1c1 */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat');
+@import url('https://fonts.googleapis.com/css2?family=Roboto');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather');
+
+:root {
+   --light-color-texto: #f8fcda;
+   --light-color-fondo: #e3e9c2;
+   --light-color-acento-1: #000000;
+   --light-color-acento-2: #586ba4;
+   --light-color-acento-3: #a5abaf;
+   --dark-color-texto: #0d0d0d;
+   --dark-color-fondo: #1c1c1e;
+   --dark-color-acento-1: #2e3440;
+   --dark-color-acento-2: #3b4252;
+   --dark-color-acento-3: #81a1c1;
+}
+
+ .light-theme {
+   color: var(--light-color-texto);
+   background-color: var(--light-color-fondo);
+}
+
+.dark-theme {
+   color: var(--dark-color-texto);
+   background-color: var(--dark-color-fondo);
+}
